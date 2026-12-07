@@ -1,13 +1,13 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/meok-nis2-de-register-mcp.html)
+[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/csoai-nis2-nl-register-mcp.html)
 
-# meok-nis2-de-register-mcp
+# csoai-nis2-nl-register-mcp
 
-[![PyPI](https://img.shields.io/pypi/v/meok-nis2-de-register-mcp)](https://pypi.org/project/meok-nis2-de-register-mcp/) [![Python](https://img.shields.io/pypi/pyversions/meok-nis2-de-register-mcp)](https://pypi.org/project/meok-nis2-de-register-mcp/)
+[![PyPI](https://img.shields.io/pypi/v/csoai-nis2-nl-register-mcp)](https://pypi.org/project/csoai-nis2-nl-register-mcp/) [![Python](https://img.shields.io/pypi/pyversions/csoai-nis2-nl-register-mcp)](https://pypi.org/project/csoai-nis2-nl-register-mcp/)
 
 
 **BSI-portal-ready NIS2 registration packets for German Mittelstand orgs.**
 
-The NIS2-Umsetzungsgesetz (German NIS2 transposition) took force **6 December 2025**. The BSI registration portal opened **6 January 2026**. ~30,000 in-scope orgs have a **~3-month window** to register — deadline mid-April to early-May 2026. Late registration = up to €2M fines under §38b BSIG, plus personal liability of management body.
+The NIS2-Umsetzungsgesetz (Dutch NIS2 (Cyberbeveiligingswet) transposition) took force **6 December 2025**. The BSI registration portal opened **6 January 2026**. ~30,000 in-scope orgs have a **~3-month window** to register — deadline mid-April to early-May 2026. Late registration = up to €2M fines under §38b BSIG, plus personal liability of management body.
 
 By [MEOK AI Labs](https://meok.ai).
 
@@ -30,7 +30,7 @@ Most Mittelstand orgs are paying €5K–€20K to consultancies for what is, me
 ## Install
 
 ```bash
-pip install meok-nis2-de-register-mcp
+pip install csoai-nis2-nl-register-mcp
 ```
 
 ## Tiers
@@ -67,7 +67,7 @@ NIS2 is just one regulation. **[councilof.ai](https://councilof.ai)** covers EU 
 
 MIT — [MEOK AI Labs](https://meok.ai), 2026.
 
-<!-- mcp-name: io.github.CSOAI-ORG/meok-nis2-de-register-mcp -->
+<!-- mcp-name: io.github.CSOAI-ORG/csoai-nis2-nl-register-mcp -->
 
 <!-- meok-moat-footer-v1 -->
 ---
@@ -110,15 +110,15 @@ Add to your `claude_desktop_config.json` (Claude Desktop) or your MCP client con
 ```json
 {
   "mcpServers": {
-    "meok-nis2-de-register-mcp": {
+    "csoai-nis2-nl-register-mcp": {
       "command": "uvx",
-      "args": ["meok-nis2-de-register-mcp"]
+      "args": ["csoai-nis2-nl-register-mcp"]
     }
   }
 }
 ```
 
-Or: `pip install meok-nis2-de-register-mcp` then run the `meok-nis2-de-register-mcp` command (stdio transport).
+Or: `pip install csoai-nis2-nl-register-mcp` then run the `csoai-nis2-nl-register-mcp` command (stdio transport).
 
 ## Examples
 
