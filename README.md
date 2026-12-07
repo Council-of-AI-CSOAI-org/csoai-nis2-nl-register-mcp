@@ -1,9 +1,7 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/csoai-nis2-nl-register-mcp.html)
 
 # csoai-nis2-nl-register-mcp
 
 [![PyPI](https://img.shields.io/pypi/v/csoai-nis2-nl-register-mcp)](https://pypi.org/project/csoai-nis2-nl-register-mcp/) [![Python](https://img.shields.io/pypi/pyversions/csoai-nis2-nl-register-mcp)](https://pypi.org/project/csoai-nis2-nl-register-mcp/)
-
 
 **BSI-portal-ready NIS2 registration packets for German Mittelstand orgs.**
 
@@ -100,8 +98,6 @@ Free tier: 10 calls/day per MCP. Pro tier (£79/mo): unlimited + cryptographical
 > Verify any signed report at <https://meok.ai/verify>.
 
 <!-- BUY-LADDER:END -->
-
-
 
 ## Configuration
 
