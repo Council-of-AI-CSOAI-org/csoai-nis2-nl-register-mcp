@@ -15,8 +15,8 @@ classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :
 dependencies = ["mcp>=1.0.0"]
 
 [project.urls]
-Homepage = "https://meok.ai/meok-nis2-nl-register-mcp"
-Repository = "https://github.com/CSOAI-ORG/meok-nis2-nl-register-mcp"
+Homepage = "https://meok.ai"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-nis2-nl-register-mcp"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
